@@ -5,6 +5,8 @@ import AddCoffe from "../Pages/AddCoffee/AddCoffe";
 import Register from "../Pages/Register/Register";
 import Login from "../Pages/Login/Login";
 import PrivateRoute from "../Utilites/PrivateRoute/PrivateRoute";
+import ProductDetail from "../ProductDetails/ProductDetail";
+import CoffeeEdit from "../CoffeEdit/CoffeeEdit";
 
 const router = createBrowserRouter([
     {
@@ -26,7 +28,16 @@ const router = createBrowserRouter([
             {
                 path: "/add-coffee",
                 element: <PrivateRoute><AddCoffe></AddCoffe></PrivateRoute>
-            }
+            },
+            {
+                path: "/coffee-detail/:id",
+                element: <PrivateRoute><ProductDetail></ProductDetail></PrivateRoute>
+            },
+            {
+                path: "/coffee-edit/:id",
+                element: <PrivateRoute><CoffeeEdit></CoffeeEdit></PrivateRoute>
+            },
+            
         ]
     }
 ])

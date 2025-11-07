@@ -55,12 +55,13 @@ const Products = ({ coffeesPromis }) => {
 
               {/* coffee function */}
               <div className="flex flex-col gap-2.5">
-                <button className="bg-[#D2B48C] py-2.5 px-3.5 text-xl text-white rounded-xl cursor-pointer">
+                <Link to={`/coffee-detail/${coffee._id}`}><button className="bg-[#D2B48C] py-2.5 px-3.5 text-xl text-white rounded-xl cursor-pointer">
                   <FaEye></FaEye>
-                </button>
+                </button></Link>
+                <Link to={`/coffee-edit/${coffee._id}`}>
                 <button className="bg-black py-2 px-3.5 text-xl text-white rounded-xl cursor-pointer">
                   <FaPen></FaPen>
-                </button>
+                </button></Link>
                 <button className="bg-red-500 py-2 px-3.5 text-xl text-white rounded-xl cursor-pointer">
                   <MdDelete></MdDelete>
                 </button>
